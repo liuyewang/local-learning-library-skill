@@ -1,0 +1,20 @@
+{
+  "name": "local-learning-library-marketplace",
+  "interface": {
+    "displayName": "Local Learning Library"
+  },
+  "plugins": [
+    {
+      "name": "local-learning-library-skill",
+      "source": {
+        "source": "local",
+        "path": "."
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

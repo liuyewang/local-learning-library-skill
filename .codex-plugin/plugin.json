@@ -1,0 +1,40 @@
+{
+  "name": "local-learning-library-skill",
+  "version": "0.1.4",
+  "description": "Turn a mixed local study-material folder into a searchable offline reading library (HTML), keeping the originals.",
+  "author": {
+    "name": "liuyewang",
+    "url": "https://github.com/liuyewang"
+  },
+  "homepage": "https://github.com/liuyewang/local-learning-library-skill",
+  "repository": "https://github.com/liuyewang/local-learning-library-skill",
+  "license": "MIT",
+  "keywords": [
+    "learning",
+    "offline",
+    "pdf",
+    "markdown",
+    "study-library"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Local Learning Library",
+    "shortDescription": "Mixed study folder → offline searchable HTML library",
+    "longDescription": "Convert a folder of PDF, Word, Markdown, TXT, images and videos into a static offline reading library with search, table of contents, dark mode and bookmarks. The source folder is read-only.",
+    "developerName": "liuyewang",
+    "category": "Productivity",
+    "composerIcon": "./assets/icon.svg",
+    "capabilities": [
+      "Folder to HTML library",
+      "Offline full-text search",
+      "Read-only source"
+    ],
+    "websiteURL": "https://github.com/liuyewang/local-learning-library-skill",
+    "privacyPolicyURL": "https://github.com/liuyewang/local-learning-library-skill/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/liuyewang/local-learning-library-skill/blob/main/LICENSE",
+    "defaultPrompt": [
+      "Turn /materials/my-course into a searchable offline study library, keeping the originals."
+    ],
+    "brandColor": "#1D4ED8"
+  }
+}
