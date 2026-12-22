@@ -1,8 +1,14 @@
 # local-learning-library
 
+[![CI](https://github.com/liuyewang/local-learning-library-skill/actions/workflows/test.yml/badge.svg)](https://github.com/liuyewang/local-learning-library-skill/actions/workflows/test.yml)
+[![skills.sh](https://skills.sh/b/liuyewang/local-learning-library-skill)](https://skills.sh/liuyewang/local-learning-library-skill/local-learning-library)
+[![License: MIT](https://img.shields.io/badge/License-MIT-0f766e.svg)](LICENSE)
+
 A local, offline study-library builder for a mixed folder of PDFs, Word files, Markdown, plain text, images and videos.
 
 **Say: "Turn /materials/my-course into a searchable offline study library, keeping the originals." → you get `Codex-my-course/开始阅读.html` next to the source folder; double-click to read.**
+
+![Local learning library: first screen of 开始阅读.html (sample course, dark mode)](https://search01.shengcaiyoushu.com/skillhub/readme/u225977/skl_local-learning-library/08f19cc8123a4072a478bd6cd21e3611.png)
 
 - Built-in full-text search, table of contents, dark mode, bookmarks; works with no network.
 - The source folder is read-only: nothing is changed or deleted. Originals and videos go to `Codex-原件归档-my-course/`.

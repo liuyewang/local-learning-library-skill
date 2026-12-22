@@ -1,6 +1,6 @@
 {
   "name": "local-learning-library-skill",
-  "version": "0.1.4",
+  "version": "1.2.3",
   "description": "Turn a mixed local study-material folder into a searchable offline reading library (HTML), keeping the originals.",
   "author": {
     "name": "liuyewang",

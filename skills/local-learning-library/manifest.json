@@ -1,6 +1,6 @@
 {
   "code": "local-learning-library",
-  "version": "0.1.4",
+  "version": "1.2.3",
   "type": "skill",
   "source": "生财 SkillHub",
   "url": "https://scys.com/skillhub/skills/skl_local-learning-library",
@@ -34,5 +34,5 @@
       "when": "全量构建并完成验收后"
     }
   ],
-  "changelog": "搜索/学习记录/纠错台三个页面的标题改用本课程标题（不再固定写“教程资料库”），搜索框示例提示改为通用文案；补单测。"
+  "changelog": "版本号统一为 1.2.3（接续 ClawHub 的 1.2.2，GitHub 原先 0.1.4 起跳，三处一致）；首次使用说明里的 Python 3.12 下载链接改为独立链接（原先被全角括号吞掉）；英文 README 补 CI/skills.sh 徽章与真实截图。"
 }

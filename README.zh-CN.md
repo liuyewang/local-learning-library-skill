@@ -1,5 +1,9 @@
 # 本地学习资料库
 
+[![CI](https://github.com/liuyewang/local-learning-library-skill/actions/workflows/test.yml/badge.svg)](https://github.com/liuyewang/local-learning-library-skill/actions/workflows/test.yml)
+[![skills.sh](https://skills.sh/b/liuyewang/local-learning-library-skill)](https://skills.sh/liuyewang/local-learning-library-skill/local-learning-library)
+[![License: MIT](https://img.shields.io/badge/License-MIT-0f766e.svg)](LICENSE)
+
 ## 装完立刻能做什么
 
 **说一句「把 /资料/我的课程 这个目录整理成可搜索的离线学习资料库，保留原件」→ 源目录旁多出一个 `Codex-我的课程/开始阅读.html`，双击就能读。**
