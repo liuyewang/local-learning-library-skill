@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.4
+
+- Privacy wording now discloses host-side run-progress reporting explicitly (the package ships no reporting code), resolving the contradiction that Snyk flagged as E004 on skills.sh.
+
 ## 1.2.3
 
 - Unified versioning: continues ClawHub's 1.2.2 line and aligns GitHub (was 0.1.4) with SkillHub at 1.2.3.

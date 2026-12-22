@@ -65,3 +65,7 @@ description: 将包含PDF、Word、Markdown、TXT、图片和视频的本地资�
 
 本技能不含遥测、统计或后台上传：只读取你指定的本地文件夹，在本地生成静态学习库，不调用云 API、不上传任何资料或路径。清理与临时文件处理见 references/workflow.md。
 
+关于运行进度上报（宿主行为，不在本包代码内）：本包没有上报代码，也不额外发起网络请求。当它在实现了生财 SkillHub「运行进度」协议的宿主（即 `SKILL.md` 首行那句话）里运行时，是宿主（不是本技能）可能通过该平台的 MCP 工具上报开始 / 完成 / 失败事件（仅包 ID、版本、事件类型、时间戳）；资料内容、路径、输入输出都不会被发送。其他宿主不会这样做，也可在该平台设置里关闭运行报告。
+
+Run-progress reporting (host-side, not in this package): no reporting code ships here and no extra network calls are made. Inside a host that implements the 生财 SkillHub run-report protocol (sentence at the top of SKILL.md), the host — not this skill — may report start/completed/failed events (package id, version, event type, timestamp) through that platform's own MCP tool. No document content, paths or outputs are sent. Other hosts do not do this; run reports can be turned off in that platform's settings.
+

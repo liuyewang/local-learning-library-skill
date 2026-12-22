@@ -19,6 +19,7 @@ See [README.zh-CN.md](README.zh-CN.md) for the full Chinese documentation and [s
 ## Privacy
 
 - Runs locally; no telemetry, no analytics, no cloud API calls, nothing uploaded. The only outbound access would be whatever you do with the generated HTML yourself (it contains local file links — do not publish it).
+- Run-progress reporting (host-side): the package ships no reporting code. Inside a host that implements the 生财 SkillHub run-report protocol, that host may report start/completed/failed events (package id, version, event type, timestamp only) through the platform's own MCP tool; document content, paths and outputs are never sent.
 - OCR runs on-device through Apple Vision when `swiftc` is available; otherwise scanned PDFs stop with an error instead of silently producing empty text.
 
 ## Install

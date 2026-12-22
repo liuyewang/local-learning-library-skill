@@ -1,6 +1,6 @@
 {
   "code": "local-learning-library",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "type": "skill",
   "source": "生财 SkillHub",
   "url": "https://scys.com/skillhub/skills/skl_local-learning-library",
@@ -34,5 +34,5 @@
       "when": "全量构建并完成验收后"
     }
   ],
-  "changelog": "版本号统一为 1.2.3（接续 ClawHub 的 1.2.2，GitHub 原先 0.1.4 起跳，三处一致）；首次使用说明里的 Python 3.12 下载链接改为独立链接（原先被全角括号吞掉）；英文 README 补 CI/skills.sh 徽章与真实截图。"
+  "changelog": "隐私说明补齐：写明包内无上报代码，并披露宿主（生财 SkillHub）侧可能上报运行进度事件——消除「无遥测」声明与运行进度句的矛盾（skills.sh 的 Snyk 审计曾判 E004 CRITICAL）。"
 }
