@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.2.5
+
+- Validate both src and href on the same element, including modified pages.
+- Require Pillow 13.0.0 during builds and validation. Document the remaining ImageMath advisory and test that image conversion does not load its arithmetic engine.
+
+- Removed channel policy and events from the general package. Restricted reader markup, local paths, helper processes and rebuild cleanup. Failed validation now exits nonzero. See PRIVACY.md for the offline scope.
+
 ## 1.2.4
 
 - Privacy wording now discloses host-side run-progress reporting explicitly (the package ships no reporting code), resolving the contradiction that Snyk flagged as E004 on skills.sh.
